@@ -433,7 +433,7 @@ AFFECT [[1224665461898798997]]
 				onPresetSave: () => {floatQuick.saveQuickToolFile()}
 				onPresetClear: () => {
 
-				floatQuick.quickTool = ~&254550717068498203&~ ;
+				floatQuick.quickTool = [];
 				floatQuick.saveQuickToolFile() ;
 
 				}
