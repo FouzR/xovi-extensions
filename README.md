@@ -137,6 +137,10 @@ Adds a new menu to the document drawer that shows only tagged files, sorted by l
 
 Press and hold the left-most icon, then drag the icon to move it around. The toolbar will turn partially blank to improve refresh speeds while moving around.
 
+### Clearing Preset   
+
+Press and hold the "Save Preset" option to clear the current preset in case of any issues with the elements.
+
 ### Adding a tool
 
 ![image](images/floating-add-remove-tool.gif)
